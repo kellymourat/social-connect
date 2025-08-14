@@ -25,6 +25,5 @@ O layout utiliza **Flexbox** para centralização e alinhamento dos elementos, p
 - Design moderno com gradiente de cores e tipografia profissional
 
 ---
-
-## Como Executar
-
+## Acesse o site
+[Visualizar SocialConnect](https://kellymourat.github.io/social-connect/)
