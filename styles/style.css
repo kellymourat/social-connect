@@ -1,0 +1,74 @@
+@charset "UTF-8";
+
+body {
+  background-image: linear-gradient(145deg, #4812f9, #ddc9ff);
+  min-height: 100vh;
+  font-family: "Open Sans", sans-serif;
+  text-align: center;
+  margin: 0;
+}
+
+#fotoKelly {
+  background: url("../assets/photo/perfilKelly.png") no-repeat center top;
+  background-size: cover;
+  height: 280px;
+  width: 255px;
+  border-radius: 50%;
+  filter: brightness(70%);
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 20px 0 30px 0;
+  text-decoration: underline;
+}
+
+.buttonSocial {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  border-radius: 50px;
+  width: 250px;
+  height: 45px;
+  background-color: rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 1.125rem;
+  margin-bottom: 20px;
+  cursor: pointer;
+  padding-left: 40px;
+  transition: all 0.3s ease;
+}
+
+.buttonSocial img {
+  height: 25px;
+  transition: transform 0.3s ease;
+}
+
+.buttonSocial p {
+  font-size: 1.125rem;
+  padding-left: 15px;
+}
+
+.buttonSocial:hover {
+  border: 2px solid #7337ff;
+  transform: translateY(-2px);
+}
+
+.buttonSocial:hover img {
+  transform: scale(1.1);
+}
+
+#iconeGithub {
+  background-color: #00000070;
+}
+
+#contentParent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
